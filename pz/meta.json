@@ -1,0 +1,13 @@
+{
+  "updated": [
+    "2026-12-18"
+  ],
+  "rows": 420866,
+  "keys": 574840,
+  "courses": 1380,
+  "shard_bytes_avg": 43707,
+  "shard_bytes_max": 56818,
+  "warnings": {
+    "plus_no_trial": 14
+  }
+}
